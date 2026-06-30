@@ -29,7 +29,7 @@ Prompt ( Análise de empresa ) - "Como eu faço uma análise sobre uma empresa e
 
 Prompt ( Qual modelo seguir? ) - "Para um iniciante no mercado financeiro, o mais indicado é começar investindo em qual modelo? Forneça-me 3 exemplos de empresas que se enquadrem nesses critérios."
 
-#Entrega Final: 
+# ENTREGA FINAL: 
 https://notebooklm.google.com/notebook/d8333015-1f33-46a5-9cc1-a4c13aee0825
 
 Resumos estruturados do assunto:
